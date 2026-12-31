@@ -1,16 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atmospheric Ledger — CO₂ in the Air, and the Warming It Drives</title>
 <meta name="description" content="Atmospheric CO2 from Mauna Loa and the global network, 1959–2025, and the global temperature anomaly it drives — explained by the carbon budget, the greenhouse effect and radiative forcing, and observed through the 16 GCOS atmospheric Essential Climate Variables. Sources: NOAA GML, NASA GISTEMP, Global Carbon Budget 2025, IPCC AR6.">
 <link rel="icon" href="data:,">
+<script>/* nb-theme: white by default; Night mode persists */
+(function(){var t="light";try{if(localStorage.getItem("nb-theme")==="dark")t="dark";}catch(e){}
+document.documentElement.setAttribute("data-theme",t);
+document.addEventListener("DOMContentLoaded",function(){
+var b=document.querySelector("[data-nb-theme-toggle]");if(!b)return;
+function sync(){b.setAttribute("aria-pressed",document.documentElement.getAttribute("data-theme")==="dark"?"true":"false");}
+sync();
+b.addEventListener("click",function(){
+var next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+document.documentElement.setAttribute("data-theme",next);
+try{localStorage.setItem("nb-theme",next);}catch(e){}
+sync();});});})();
+</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
+    <div class="nb-theme-row"><button type="button" class="nb-theme-toggle" data-nb-theme-toggle aria-pressed="false">Night mode</button></div>
     <p class="kicker">Atmospheric Ledger · A science ledger, not a live sensor</p>
     <h1>CO₂ in the air, and the warming it drives</h1>
     <p class="lede">How much carbon dioxide is in the atmosphere, how fast it is rising, and how much the planet has warmed because of it — explained by the carbon budget, the greenhouse effect and radiative forcing, and observed through the 16 GCOS atmospheric Essential Climate Variables.</p>
